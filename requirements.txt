@@ -1,0 +1,15 @@
+# APK-Forge's own Python code has ZERO external dependencies — it uses
+# only zipfile, struct, hashlib, subprocess, re, and json from the
+# standard library.
+#
+# What it DOES need are external, industry-standard reverse-engineering
+# tools that it wraps via subprocess. These are not Python packages —
+# install them at the OS level. Run install.sh on Kali/Debian to get
+# all of them in one shot, or install manually:
+#
+#   apktool     -> sudo apt install apktool
+#   jadx        -> sudo apt install jadx
+#   default-jdk -> sudo apt install default-jdk   (apktool + jadx need Java)
+#   openssl     -> sudo apt install openssl        (usually pre-installed)
+#
+# Nothing here needs `pip install`.
